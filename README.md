@@ -39,9 +39,9 @@ Automatic UI updates after add, edit, and delete operations
 Smooth scrolling to the edit form when editing an expense
 
 Live Demo
-Frontend
+Frontend:https://bucolic-eclair-22d935.netlify.app
 
-Backend
+Backend:https://mini-expense-tracker-pe3n.onrender.com
 
 Tech Stack
 Frontend
@@ -62,13 +62,15 @@ Development Tools
 Vite
 Postman
 Git & GitHub
+Netlify (Frontend Hosting)
+Render (Backend Hosting)
 
 How to Run Locally
 
 1. Clone the Repository
 
-   git clone
-   cd Studio-Graphene
+git clone https://github.com/DipikaNayan/mini-expense-tracker.git
+cd mini-expense-tracker
 
 2. Backend Setup
 
@@ -93,6 +95,10 @@ http://localhost:5173
    PORT=5000
 
 API Documentation
+Base API URL
+
+https://mini-expense-tracker-pe3n.onrender.com/api
+
 Get All Expenses
 
 GET
@@ -162,8 +168,12 @@ Response
 }
 }
 
+Repository Structure
+
+This project follows a monorepo architecture containing both frontend and backend applications within a single GitHub repository.
+
 Project Structure
-Studio-Graphene/
+mini-expense-tracker/
 │
 ├── backend/
 │ ├── config/
